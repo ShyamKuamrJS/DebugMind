@@ -1,0 +1,11 @@
+2026-11-25 10:15:30 INFO [auth-service] User 1021 logged in
+2026-11-25 10:15:31 INFO [payment-service] Processing order 5531
+2026-11-25 10:15:32 WARN [payment-service] Database response slow: 2300ms
+2026-11-25 10:15:33 ERROR [payment-service] Connection timeout to db-primary after 3000ms
+2026-11-25 10:16:10 INFO [auth-service] User 1044 logged in
+2026-11-25 10:16:45 ERROR [order-service] NullPointerException at OrderController.java:42
+2026-11-25 10:17:02 INFO [payment-service] Processing order 5532
+2026-11-25 10:17:05 ERROR [payment-service] Connection timeout to db-primary after 3000ms
+2026-11-25 10:18:20 WARN [auth-service] Too many login attempts for user 1050
+2026-11-25 10:19:00 ERROR [payment-service] Connection timeout to db-primary after 5000ms
+2026-11-25 10:19:30 CRITICAL [order-service] OutOfMemoryError: Java heap space
